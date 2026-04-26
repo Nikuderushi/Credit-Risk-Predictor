@@ -12,10 +12,6 @@ The final deployed model is an **Extra Trees Classifier** selected after benchma
 
 ---
 
-## Demo
-
-![App Screenshot](1777183479801_image.png)
-
 The app provides:
 - A clean, premium-styled form for entering applicant details
 - An animated **Creditworthiness Gauge** (Plotly)
@@ -183,4 +179,4 @@ This project is for educational and portfolio purposes. The German Credit datase
 
 ## Author
 
-Built with ❤️ using Python and Streamlit.
+Rushikesh Nikude
